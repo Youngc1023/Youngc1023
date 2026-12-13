@@ -5,17 +5,3 @@
 </div>
 
 <br/>
-
----
-
-### 🗂️ ABOUT ARCHITECTURE
-
-> **"작은 디테일 하나까지 끝까지 집요하고 꼼꼼하게 완성합니다."**
-
-```yaml
-미고랭 라면: ACS_PART
-멕시칸 타코: HTML, CSS, JS, LUA
-오전/오후:
-  - Clean Architecture & High Optimization
-  - Modular & Maintainable Code Pattern
-  - Seamless UI/UX Interaction
